@@ -1,6 +1,6 @@
 # Install
 
-## use main script only
+## Use main script only
 
 To use the main.py you don't have to install some extra pip. You just need Python >= 3.9
 
